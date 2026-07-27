@@ -1,0 +1,382 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+                              out/syscalls.o (__errno)
+c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+                              c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o (exit)
+c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+                              c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o) (_global_impure_ptr)
+c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+                              c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o (__libc_init_array)
+c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
+                              c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o (memset)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00100000         xr
+SRAM             0x20000000         0x00020000         xrw
+CCMRAM           0x10000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+LOAD out/main.o
+LOAD out/stm32_startup.o
+LOAD out/syscalls.o
+START GROUP
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp\libgcc.a
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp\libgcc.a
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a
+END GROUP
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+LOAD c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+                0x00000200                _Min_Heap_Size = 0x200
+                0x00000400                _Min_Stack_Size = 0x400
+                0x20020000                _estack = (ORIGIN (SRAM) + LENGTH (SRAM))
+
+.isr_vector     0x08000000      0x188
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x188 out/stm32_startup.o
+                0x08000000                vectors
+                0x08000188                . = ALIGN (0x4)
+
+.text           0x08000188      0x530
+                0x08000188                . = ALIGN (0x4)
+ *(.text)
+ .text          0x08000188        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+ .text          0x08000188       0x40 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+ .text          0x080001c8       0x7c c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+                0x080001c8                _stack_init
+                0x080001d0                _start
+                0x080001d0                _mainCRTStartup
+ .text          0x08000244       0xc0 out/main.o
+                0x08000244                fun
+                0x080002b4                main
+ .text          0x08000304       0xcc out/stm32_startup.o
+                0x08000304                RTC_Alarm_IRQHandler
+                0x08000304                HASH_RNG_IRQHandler
+                0x08000304                EXTI2_IRQHandler
+                0x08000304                TIM8_CC_IRQHandler
+                0x08000304                DebugMon_Handler
+                0x08000304                TIM1_CC_IRQHandler
+                0x08000304                DMA2_Stream5_IRQHandler
+                0x08000304                HardFault_Handler
+                0x08000304                DMA1_Stream5_IRQHandler
+                0x08000304                SysTick_Handler
+                0x08000304                PVD_IRQHandler
+                0x08000304                SDIO_IRQHandler
+                0x08000304                TAMP_STAMP_IRQHandler
+                0x08000304                PendSV_Handler
+                0x08000304                NMI_Handler
+                0x08000304                CAN2_RX1_IRQHandler
+                0x08000304                EXTI3_IRQHandler
+                0x08000304                TIM8_TRG_COM_TIM14_IRQHandler
+                0x08000304                TIM1_UP_TIM10_IRQHandler
+                0x08000304                TIM8_UP_TIM13_IRQHandler
+                0x08000304                I2C3_ER_IRQHandler
+                0x08000304                EXTI0_IRQHandler
+                0x08000304                I2C2_EV_IRQHandler
+                0x08000304                DMA1_Stream2_IRQHandler
+                0x08000304                CAN1_RX0_IRQHandler
+                0x08000304                FPU_IRQHandler
+                0x08000304                OTG_HS_WKUP_IRQHandler
+                0x08000304                UsageFault_Handler
+                0x08000304                CAN2_SCE_IRQHandler
+                0x08000304                DMA2_Stream2_IRQHandler
+                0x08000304                SPI1_IRQHandler
+                0x08000304                TIM6_DAC_IRQHandler
+                0x08000304                TIM1_BRK_TIM9_IRQHandler
+                0x08000304                DCMI_IRQHandler
+                0x08000304                CAN2_RX0_IRQHandler
+                0x08000304                DMA2_Stream3_IRQHandler
+                0x08000304                USART6_IRQHandler
+                0x08000304                USART3_IRQHandler
+                0x08000304                CRYP_IRQHandler
+                0x08000304                DMA2_Stream6_IRQHandler
+                0x08000304                CAN1_RX1_IRQHandler
+                0x08000304                UART5_IRQHandler
+                0x08000304                DMA2_Stream0_IRQHandler
+                0x08000304                TIM4_IRQHandler
+                0x08000304                I2C1_EV_IRQHandler
+                0x08000304                DMA1_Stream6_IRQHandler
+                0x08000304                DMA1_Stream1_IRQHandler
+                0x08000304                UART4_IRQHandler
+                0x08000304                TIM3_IRQHandler
+                0x08000304                RCC_IRQHandler
+                0x08000304                TIM8_BRK_TIM12_IRQHandler
+                0x08000304                Default_Handler
+                0x08000304                EXTI15_10_IRQHandler
+                0x08000304                ADC_IRQHandler
+                0x08000304                DMA1_Stream7_IRQHandler
+                0x08000304                TIM7_IRQHandler
+                0x08000304                CAN2_TX_IRQHandler
+                0x08000304                TIM5_IRQHandler
+                0x08000304                DMA2_Stream7_IRQHandler
+                0x08000304                I2C3_EV_IRQHandler
+                0x08000304                EXTI9_5_IRQHandler
+                0x08000304                RTC_WKUP_IRQHandler
+                0x08000304                ETH_WKUP_IRQHandler
+                0x08000304                SPI2_IRQHandler
+                0x08000304                OTG_HS_EP1_IN_IRQHandler
+                0x08000304                MemManage_Handler
+                0x08000304                DMA1_Stream0_IRQHandler
+                0x08000304                CAN1_TX_IRQHandler
+                0x08000304                SVC_Handler
+                0x08000304                EXTI4_IRQHandler
+                0x08000304                FSMC_IRQHandler
+                0x08000304                ETH_IRQHandler
+                0x08000304                OTG_HS_EP1_OUT_IRQHandler
+                0x08000304                WWDG_IRQHandler
+                0x08000304                TIM2_IRQHandler
+                0x08000304                OTG_FS_WKUP_IRQHandler
+                0x08000304                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08000304                OTG_HS_IRQHandler
+                0x08000304                EXTI1_IRQHandler
+                0x08000304                USART2_IRQHandler
+                0x08000304                I2C2_ER_IRQHandler
+                0x08000304                DMA2_Stream1_IRQHandler
+                0x08000304                CAN1_SCE_IRQHandler
+                0x08000304                FLASH_IRQHandler
+                0x08000304                DMA2_Stream4_IRQHandler
+                0x08000304                BusFault_Handler
+                0x08000304                USART1_IRQHandler
+                0x08000304                OTG_FS_IRQHandler
+                0x08000304                SPI3_IRQHandler
+                0x08000304                DMA1_Stream4_IRQHandler
+                0x08000304                I2C1_ER_IRQHandler
+                0x08000304                DMA1_Stream3_IRQHandler
+                0x0800030a                Reset_Handler
+ .text          0x080003d0      0x25c out/syscalls.o
+                0x080003d0                initialise_monitor_handles
+                0x080003dc                _getpid
+                0x080003ea                _kill
+                0x0800040a                _exit
+                0x0800041e                _read
+                0x08000458                _write
+                0x08000490                _close
+                0x080004a6                _fstat
+                0x080004c4                _isatty
+                0x080004d8                _lseek
+                0x080004f0                _open
+                0x0800050a                _wait
+                0x08000528                _unlink
+                0x08000546                _times
+                0x0800055c                _stat
+                0x0800057a                _link
+                0x0800059a                _fork
+                0x080005b0                _execve
+                0x080005d2                _sbrk
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+ .text          0x0800062c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+ *(.text.*)
+ .text.__errno  0x0800062c        0xc c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+                0x0800062c                __errno
+ .text.exit     0x08000638       0x28 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+                0x08000638                exit
+ .text.__libc_init_array
+                0x08000660       0x48 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+                0x08000660                __libc_init_array
+ .text.memset   0x080006a8       0x10 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
+                0x080006a8                memset
+                0x080006b8                . = ALIGN (0x4)
+                0x080006b8                _etext = .
+
+.glue_7         0x080006b8        0x0
+ .glue_7        0x080006b8        0x0 linker stubs
+
+.glue_7t        0x080006b8        0x0
+ .glue_7t       0x080006b8        0x0 linker stubs
+
+.vfp11_veneer   0x080006b8        0x0
+ .vfp11_veneer  0x080006b8        0x0 linker stubs
+
+.v4_bx          0x080006b8        0x0
+ .v4_bx         0x080006b8        0x0 linker stubs
+
+.init           0x080006b8        0xc
+ .init          0x080006b8        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+                0x080006b8                _init
+ .init          0x080006bc        0x8 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+
+.fini           0x080006c4        0xc
+ .fini          0x080006c4        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+                0x080006c4                _fini
+ .fini          0x080006c8        0x8 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+
+.iplt           0x080006d0        0x0
+ .iplt          0x080006d0        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+
+.rodata         0x080006d0       0x5c
+                0x080006d0                . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x080006d0       0x24 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+ .rodata        0x080006f4        0xd out/main.o
+                0x080006f4                input
+                0x080006fa                MAX_VALUE
+                0x080006fc                d
+                0x08000700                e
+ *fill*         0x08000701        0x3 
+ .rodata        0x08000704       0x24 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+ *(.rodata.*)
+ .rodata._global_impure_ptr
+                0x08000728        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+                0x08000728                _global_impure_ptr
+                0x0800072c                _erodata = .
+                0x08000738                _la_data = LOADADDR (.data)
+
+.eh_frame       0x0800072c        0x4
+ .eh_frame      0x0800072c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+ .eh_frame      0x0800072c        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+
+.ARM.extab      0x08000730        0x0
+ .ARM.extab     0x08000730        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+
+.ARM.exidx      0x08000730        0x8
+ .ARM.exidx     0x08000730        0x8 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+                                 0x10 (size before relaxing)
+
+.rel.dyn        0x08000738        0x0
+ .rel.iplt      0x08000738        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+
+.data           0x20000000       0x80 load address 0x08000738
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                _sdata = .
+                0x20000000                __data_start__ = .
+ *(.data)
+ .data          0x20000000        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+ .data          0x20000000        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+                0x20000000                __dso_handle
+ .data          0x20000004        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .data          0x20000004       0x14 out/main.o
+                0x20000004                dataArray
+ .data          0x20000018        0x0 out/stm32_startup.o
+ .data          0x20000018        0x4 out/syscalls.o
+                0x20000018                environ
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+ .data          0x2000001c        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+ *(.data.*)
+ .data._impure_ptr
+                0x2000001c        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+                0x2000001c                _impure_ptr
+ .data.impure_data
+                0x20000020       0x60 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+                0x20000080                . = ALIGN (0x4)
+                0x20000080                _edata = .
+                0x20000080                __data_end__ = .
+
+.init_array     0x20000080        0x4 load address 0x080007b8
+ .init_array    0x20000080        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+
+.fini_array     0x20000084        0x4 load address 0x080007bc
+ .fini_array    0x20000084        0x4 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+
+.igot.plt       0x20000088        0x0 load address 0x080007c0
+ .igot.plt      0x20000088        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+
+.bss            0x20000088       0x50 load address 0x080007c0
+                0x20000088                . = ALIGN (0x4)
+                0x20000088                _sbss = .
+                0x20000088                __bss_start__ = .
+ *(.bss)
+ .bss           0x20000088        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+ .bss           0x20000088       0x1c c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+ .bss           0x200000a4        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .bss           0x200000a4       0x2c out/main.o
+                0x200000a4                count
+                0x200000a8                buffer
+ .bss           0x200000d0        0x0 out/stm32_startup.o
+ .bss           0x200000d0        0x8 out/syscalls.o
+                0x200000d0                __env
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+ .bss           0x200000d8        0x0 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+ *(.bss.*)
+ *(COMMON)
+                0x200000d8                . = ALIGN (0x4)
+                0x200000d8                _ebss = .
+                0x200000d8                __bss_end__ = .
+                0x080007c0                _siccmram = LOADADDR (.ccmram)
+
+.ccmram         0x10000000        0x0 load address 0x080007c0
+                0x10000000                . = ALIGN (0x4)
+                0x10000000                _sccmram = .
+ *(.ccmram)
+ *(.ccmram.*)
+                0x10000000                . = ALIGN (0x4)
+                0x10000000                _eccmram = .
+
+._user_heap_stack
+                0x200000d8      0x600
+                0x200000d8                . = ALIGN (0x8)
+                0x200000d8                PROVIDE (end = .)
+                [!provide]                PROVIDE (_end = .)
+                0x200002d8                . = (. + _Min_Heap_Size)
+ *fill*         0x200000d8      0x200 
+                0x200006d8                . = (. + _Min_Stack_Size)
+ *fill*         0x200002d8      0x400 
+                0x200006d8                . = ALIGN (0x8)
+                0x200006d8                _end = .
+OUTPUT(out/final.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x1e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001e       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004c       0x1c c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000068       0x2e out/main.o
+ .ARM.attributes
+                0x00000096       0x2e out/stm32_startup.o
+ .ARM.attributes
+                0x000000c4       0x2e out/syscalls.o
+ .ARM.attributes
+                0x000000f2       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+ .ARM.attributes
+                0x00000120       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x0000014e       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x0000017c       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x000001aa       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x000001d8       0x2e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000206       0x1e c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m/nofp/crtn.o
+
+.comment        0x00000000       0x49
+ .comment       0x00000000       0x49 out/main.o
+                                 0x4a (size before relaxing)
+ .comment       0x00000049       0x4a out/stm32_startup.o
+ .comment       0x00000049       0x4a out/syscalls.o
+
+.debug_frame    0x00000000       0x94
+ .debug_frame   0x00000000       0x20 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-errno.o)
+ .debug_frame   0x00000020       0x28 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-exit.o)
+ .debug_frame   0x00000048       0x2c c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-init.o)
+ .debug_frame   0x00000074       0x20 c:/program files (x86)/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a(lib_a-memset.o)
